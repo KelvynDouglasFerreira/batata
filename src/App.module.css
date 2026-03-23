@@ -1,0 +1,140 @@
+:root {
+    --dark: #0b3557;
+    --fl: #ffffff;
+}
+
+.s1 {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 100px;
+}
+
+.imgSide {
+    width: 300px;
+    border-radius: 999px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 3px 10px #090909;
+}
+
+.imgSide img {
+    width: 300px;
+    height: 300px;
+    transition: 200ms linear;
+    filter: grayscale(1);
+}
+
+.imgSide img:hover {
+    transform: scale(1.1);
+    filter: grayscale(0);
+}
+
+.textSide {
+    width: 500px;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.textSide h1 {
+    font-size: 48px;
+    width: 100%;
+}
+
+.textSide p {
+    font-size: 22px;
+}
+
+.s2 {
+    min-height: 100vh;
+    background-image: url('https://th.bing.com/th/id/OIP.HXywHn_3Yl5enKj2bYIongHaEK?w=309&h=180&c=7&r=0&o=7&pid=1.7&rm=3.bg');
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+
+.card img {
+    width: 100%;
+}
+
+.s3 {
+    min-height: 100vh;
+}
+
+.s4 {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 2px solid var(--dark);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0px 3px 10px var(--dark);
+    width: 300px;
+}
+
+.formulario label {
+    width: 100%;
+    margin-bottom: -15px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.formulario textarea {
+    height: 150px;
+    resize: none;
+}
+
+.btn {
+    padding: 10px;
+    width: 100%;
+    border-radius: 10px;
+    background: transparent;
+    border: 2px solid var(--dark);
+    transition: 200ms;
+}
+
+.btn:hover {
+    cursor: pointer;
+    background-color: var(--dark);
+    color: var(--fl);
+    box-shadow: 0px 3px 10px var(--dark);
+}
+
+@media (max-width: 1000px) {
+    .s1 {
+        min-height: 60vh;
+        padding: 100px 20px 20px;
+    }
+
+    .textSide {
+        height: 300px;
+    }
+}
